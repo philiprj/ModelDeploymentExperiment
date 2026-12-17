@@ -10,16 +10,16 @@ app = FastAPI()
 
 # Add CORS middleware to allow access from other domains.
 # This is required for the frontend to access the API. Not implimented here.
-origins = ["*"]
-methods = ["*"]
-headers = ["*"]
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=origins,
-    allow_credentials=True,
-    allow_methods=methods,
-    allow_headers=headers,
-)
+# origins = ["*"]
+# methods = ["*"]
+# headers = ["*"]
+# app.add_middleware(
+#     CORSMiddleware,
+#     allow_origins=origins,
+#     allow_credentials=True,
+#     allow_methods=methods,
+#     allow_headers=headers,
+# )
 
 version = 1
 path = Path.cwd()
